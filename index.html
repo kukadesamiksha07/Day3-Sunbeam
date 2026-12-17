@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Sunbeam Infotech</title>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="brand">
+                <span class="brand-badge">S</span>
+                <div class="brand-text">
+                    <span class="brand-name">Sunbeam Infotech</span>
+                    <span class="brand-tagline">Empowering Careers Through Technology</span>
+                </div>
+            </a>
+
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#courses">Courses</a></li>
+                    <li><a href="#admission">Admission</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero">
+        <img src="college.png" alt="Sunbeam Infotech Campus" class="hero-bg">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1>Welcome to Sunbeam Infotech</h1>
+            <p>Build your future with quality education, expert faculty, industry-oriented training and excellent career opportunities.</p>
+            <a href="#admission" class="hero-btn">Apply for Admission</a>
+        </div>
+    </section>
+
+    <section id="courses" class="courses-section">
+        <div class="section-header">
+            <h2>Our Courses</h2>
+            <p>Explore our professional training programs and career-oriented courses.</p>
+        </div>
+
+        <div class="courses-grid">
+            <div class="course-card">
+                <div class="course-icon" aria-hidden="true">&#128187;</div>
+                <h3>CDAC Courses</h3>
+                <p>Professional postgraduate diploma programs designed to develop advanced IT skills and prepare students for careers in the software industry.</p>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon" aria-hidden="true">&#127891;</div>
+                <h3>Internship Courses</h3>
+                <p>Gain practical industry experience through hands-on projects, technical training and real-world application development.</p>
+            </div>
+
+            <div class="course-card">
+                <div class="course-icon" aria-hidden="true">&#128218;</div>
+                <h3>Modular Courses</h3>
+                <p>Learn specific technologies and programming skills through short-term, focused training programs designed for professional development.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="admission" class="admission-section">
+        <div class="section-header">
+            <h2>Admission Enquiry</h2>
+            <p>Fill out the form below to enquire about admissions.</p>
+        </div>
+
+        <form class="enquiry-form" action="#" method="post">
+            <div class="form-group">
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-group">
+                <label for="phone">Phone Number</label>
+                <input type="tel" id="phone" name="phone" placeholder="Enter your phone number" required>
+            </div>
+
+            <div class="form-group">
+                <label for="course">Select Course</label>
+                <select id="course" name="course" required>
+                    <option value="">-- Select a Course --</option>
+                    <option value="cdac">CDAC Courses</option>
+                    <option value="internship">Internship Courses</option>
+                    <option value="modular">Modular Courses</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label for="address">Address</label>
+                <textarea id="address" name="address" rows="3" placeholder="Enter your address" required></textarea>
+            </div>
+
+            <button type="submit" class="submit-btn">Submit Enquiry</button>
+        </form>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="footer-info">
+            <h3>Sunbeam Infotech</h3>
+            <p>Address: Pune, Maharashtra, India</p>
+            <p>Email: info@sunbeaminfo.in</p>
+            <p>Phone: +91 20 2440 3095</p>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Sunbeam Infotech. All Rights Reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
